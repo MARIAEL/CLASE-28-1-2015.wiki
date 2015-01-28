@@ -49,3 +49,8 @@ Por ejemplo, cuando configuramos un usuario, ETC tiene las indicaciones para que
 ----------------------  
 
 
+
+![](http://grabilla.com/0511c-d5044934-fdd3-4652-abd9-21549344509b.png)  
+
+El archivo con .. es el padre.  
+El que tiene . soy yo mismo.
