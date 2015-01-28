@@ -25,5 +25,10 @@ ls -l /
 **ETC** son archivos de configuración.  
 Por ejemplo, cuando configuramos un usuario, ETC tiene las indicaciones para que se cree en la carpeta Home.  
 
+**LIB* opera como una librería.  
+
+**MEDIA** gestiona los USB, discos duros extraíbles.  
+
+
 
 
