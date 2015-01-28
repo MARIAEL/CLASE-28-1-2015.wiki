@@ -1,1 +1,7 @@
-CLASE-28-1-2015 
+CLASE-28-1-2015   
+
+Windows no admite Windows Server y Windows XP, pe. al mismo tiempo, pero Linux sí que admite tener un Server y otro sistema gráfico a la vez.  
+
+**ls -l /**  
+nos lista todos los archivos desde la raíz (estemos en el directorio que sea).  
+
