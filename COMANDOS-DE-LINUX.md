@@ -48,6 +48,7 @@ Por ejemplo, cuando configuramos un usuario, ETC tiene las indicaciones para que
 
 ----------------------  
 
+**ls -la** sirve para que nos liste con más información.
 
 
 ![](http://grabilla.com/0511c-d5044934-fdd3-4652-abd9-21549344509b.png)  
