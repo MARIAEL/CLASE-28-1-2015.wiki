@@ -4,4 +4,6 @@ Windows no admite Windows Server y Windows XP, pe. al mismo tiempo, pero Linux s
 
 **ls -l /**  
 nos lista todos los archivos desde la raíz (estemos en el directorio que sea).  
-ls es el comando, -l es la opción.
+ls es el comando, -l es la opción.  
+
+La carpeta BIN contiene los comandos que están en sistema binario, todo lo que se puede ejecutar (.exe).
