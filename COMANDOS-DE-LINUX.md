@@ -8,4 +8,6 @@ ls es el comando, -l es la opción.
 
 ls -l /var/www/html  -- nos listaría los ficheros que haya en HTML 
 
-La carpeta BIN contiene los comandos que están en sistema binario, todo lo que se puede ejecutar (.exe).
+La carpeta BIN contiene los comandos que están en sistema binario, todo lo que se puede ejecutar (.exe).  
+Linux es un UNIX (lenguaje) pero en formato abierto.  
+Mac es otro lenguaje Unix pero en formato cerrado.
