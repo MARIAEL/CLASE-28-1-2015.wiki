@@ -20,5 +20,10 @@ Para ver los archivos que tenemos desde la raíz (root /) ejecutar los comandos:
 
 ls -l / 
 
-![](http://grabilla.com/0511c-5789affd-af8d-42fe-bf51-9fbaa5b9b168.png)
+![](http://grabilla.com/0511c-5789affd-af8d-42fe-bf51-9fbaa5b9b168.png)  
+
+**ETC** son archivos de configuración.  
+Por ejemplo, cuando configuramos un usuario, ETC tiene las indicaciones para que se cree en la carpeta Home.  
+
+
 
