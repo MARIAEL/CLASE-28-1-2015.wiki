@@ -46,4 +46,6 @@ Por ejemplo, cuando configuramos un usuario, ETC tiene las indicaciones para que
 **VAR** contiene ficheros variables (páginas web, la cola de impresión).
 
 
+----------------------  
+
 
