@@ -37,3 +37,5 @@ GRANT ALL PRIVILEGES ON $1.* TO $1@localhost;
 FLUSH PRIVILEGES;
 EOF
 ``` 
+
+![](http://grabilla.com/0511e-e3d9bb6e-a747-4332-9170-854a4f274fc4.png)
