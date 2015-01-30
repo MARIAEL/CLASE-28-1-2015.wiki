@@ -7,3 +7,8 @@
 ![](http://grabilla.com/0511d-24de6363-7755-4710-8103-8a6f7371d5c3.png)
 
 ![](http://grabilla.com/0511d-26256c7a-ffcf-4256-b803-90bc7517b5e6.png)
+
+
+SCRIPT PARA DESCARGAR WORDPRESS Y CREAR CARPETA CON CADA WEB QUE QUERAMOS HACER:
+
+![](http://grabilla.com/0511e-19b5d1fb-4909-4666-a7a8-37cbfea89f9c.png)
