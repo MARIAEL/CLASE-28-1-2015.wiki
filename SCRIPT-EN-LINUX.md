@@ -23,17 +23,17 @@ Comprobamos que nos ha creado una carpeta MISZAPATOS donde ha instalado wordpres
 
 ![](http://grabilla.com/0511e-93dbd286-4f35-47cc-8b12-8f82c3ee1082.png)  
 
-+# Script para crear Base de Datos
-+```bash
-+# Crear Base de datos
-+echo "creando BD"
-+pass=`tr -dc A-Za-z0-9 < /dev/urandom | head -c 8 | xargs`
-+echo $pass
-+
-+mysql -u root -pPASSWORD << EOF
-+CREATE DATABASE IF NOT EXISTS $1;
-+GRANT USAGE ON *.* TO $1@localhost IDENTIFIED BY '$pass';
-+GRANT ALL PRIVILEGES ON $1.* TO $1@localhost;
-+FLUSH PRIVILEGES;
-+EOF
-+``` 
+# Script para crear Base de Datos
+```bash
+# Crear Base de datos
+echo "creando BD"
+pass=`tr -dc A-Za-z0-9 < /dev/urandom | head -c 8 | xargs`
+echo $pass
+
+mysql -u root -pPASSWORD << EOF
+CREATE DATABASE IF NOT EXISTS $1;
+GRANT USAGE ON *.* TO $1@localhost IDENTIFIED BY '$pass';
+GRANT ALL PRIVILEGES ON $1.* TO $1@localhost;
+FLUSH PRIVILEGES;
+EOF
+``` 
