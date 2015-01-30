@@ -49,4 +49,6 @@ Buscamos en el navegador nuestra IP seguida de la nueva web.
 
 Hacemos Clic en wordpress  
 
-![](http://grabilla.com/0511e-d5494994-351d-4d13-89bd-3dd7c6e886a7.png)
+![](http://grabilla.com/0511e-d5494994-351d-4d13-89bd-3dd7c6e886a7.png)  
+
+![](http://grabilla.com/0511e-494ae82e-f7ab-4e75-83bc-e7c3e16ee571.png)
