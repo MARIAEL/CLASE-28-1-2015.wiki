@@ -45,4 +45,5 @@ Si creo otra carpeta nueva de web, cuando ejecuto la script me asignará una con
 ![](http://grabilla.com/0511e-ba2d9920-2be9-4721-80ba-fdf331e58e5f.png)   
 Buscamos en el navegador nuestra IP seguida de la nueva web.  
 
-![](http://grabilla.com/0511e-3ded9499-f5db-4c0e-9755-a3729df294d0.html)
+![](http://grabilla.com/0511e-3ded9499-f5db-4c0e-9755-a3729df294d0.png)
+
