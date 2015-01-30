@@ -39,3 +39,7 @@ EOF
 ``` 
 
 ![](http://grabilla.com/0511e-e3d9bb6e-a747-4332-9170-854a4f274fc4.png)
+
+Si creo otra carpeta nueva de web, cuando ejecuto la script me asignará una contraseña  
+
+![](http://grabilla.com/0511e-8959a84a-2331-4513-9c32-40d7f35d5804.html)
