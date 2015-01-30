@@ -18,3 +18,7 @@ SCRIPT PARA DESCARGAR WORDPRESS Y CREAR CARPETA CON CADA WEB QUE QUERAMOS HACER:
 SCRIPT PARA INSTALAR WORDPRESS, DESCOMPRIMIRLO, CREAR UNA CARPETA CON EL NOMBRE DE LA WEB, ELIMINAR EL ZIP. Y EL WORDPRESS  
 
 ![](http://grabilla.com/0511e-211feff3-0706-46c7-aab0-addbd1c8fe41.png)
+
+Comprobamos que nos ha creado una carpeta MISZAPATOS donde ha instalado wordpress descomprimido.
+
+![](http://grabilla.com/0511e-93dbd286-4f35-47cc-8b12-8f82c3ee1082.png)
