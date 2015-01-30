@@ -42,4 +42,4 @@ EOF
 
 Si creo otra carpeta nueva de web, cuando ejecuto la script me asignará una contraseña  
 
-![](http://grabilla.com/0511e-8959a84a-2331-4513-9c32-40d7f35d5804.html)
+![](http://grabilla.com/0511e-ba2d9920-2be9-4721-80ba-fdf331e58e5f.png)
